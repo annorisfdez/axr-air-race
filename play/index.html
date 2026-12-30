@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ce171e">
+<title>Fly a lap — AXR</title>
+    <meta name="description" content="Fly a lap of the AXR air race track on the Douro: pass between the pylons, avoid penalties, set your best time.">
+
+    
+    
+    
+    
+    
+    
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fly a lap — AXR">
+    <meta property="og:description" content="Fly a lap of the AXR air race track on the Douro: pass between the pylons, avoid penalties, set your best time.">
+<meta property="og:url" content="/play">
+    <meta property="og:image" content="/storage/80/og-play.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="preload" as="font" href="/build/assets/roboto-variable-normal-DYIxWhlt.woff2" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" as="font" href="/build/assets/roboto-variable-normal-ccAYIvAh.woff2" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" as="font" href="/build/assets/venus-700-italic-KlyXEjoh.woff2" type="font/woff2" crossorigin="anonymous" />
+<style>
+@font-face {
+  font-family: "Roboto";
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url("/build/assets/roboto-variable-italic-BdF9m8sc.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url("/build/assets/roboto-variable-italic-BZYj8CJm.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/build/assets/roboto-variable-italic-BdF9m8sc.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/build/assets/roboto-variable-italic-BZYj8CJm.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/roboto-variable-italic-BdF9m8sc.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/roboto-variable-italic-BZYj8CJm.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/roboto-variable-italic-BdF9m8sc.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/roboto-variable-italic-BZYj8CJm.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url("/build/assets/roboto-variable-italic-BdF9m8sc.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url("/build/assets/roboto-variable-italic-BZYj8CJm.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("/build/assets/roboto-variable-normal-DYIxWhlt.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("/build/assets/roboto-variable-normal-ccAYIvAh.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/build/assets/roboto-variable-normal-DYIxWhlt.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/build/assets/roboto-variable-normal-ccAYIvAh.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/roboto-variable-normal-DYIxWhlt.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/roboto-variable-normal-ccAYIvAh.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/roboto-variable-normal-DYIxWhlt.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/roboto-variable-normal-ccAYIvAh.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("/build/assets/roboto-variable-normal-DYIxWhlt.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("/build/assets/roboto-variable-normal-ccAYIvAh.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+.font-roboto {
+  font-family: var(--font-roboto);
+}
+
+@font-face {
+  font-family: "Venus";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/venus-700-italic-KlyXEjoh.woff2") format("woff2");
+}
+
+.font-venus {
+  font-family: var(--font-venus);
+}
+
+:root {
+  --font-roboto: "Roboto";
+  --font-venus: "Venus";
+}
+</style><script>try{if(sessionStorage.getItem("arcGate"))document.documentElement.classList.add("gx-in")}catch(e){}</script>
+<link rel="preload" as="style" href="/build/assets/play-2w6U6m7a.css" /><link rel="modulepreload" as="script" href="/build/assets/play-mhDpfHKE.js" /><link rel="modulepreload" as="script" href="/build/assets/config-Dcx4DTdv.js" /><link rel="modulepreload" as="script" href="/build/assets/pass-CrIrehBb.js" /><link rel="modulepreload" as="script" href="/build/assets/edge540-red-DuZOMXoB.js" /><link rel="stylesheet" href="/build/assets/play-2w6U6m7a.css" data-navigate-track="reload" /><script type="module" src="/build/assets/play-mhDpfHKE.js" data-navigate-track="reload"></script><link rel="stylesheet" href="/custom.css"></head>
+<body data-state="menu">
+<canvas id="c" aria-label="Air race game"></canvas>
+<div class="flash" id="flash"></div>
+<div class="hud" id="hud">
+  <div class="top"><a class="logo" href="/en" aria-label="AXR home"><img src="/images/axr-logo.svg" alt="AXR Air Race Series"></a><span class="tr"><span class="run"><button class="exit rst pse" id="pse" type="button" aria-keyshortcuts="P Space"><span aria-hidden="true">❚❚</span> <span class="rl">Pause</span><kbd aria-hidden="true">P</kbd></button><button class="exit rst" id="rst" type="button" aria-keyshortcuts="Escape"><span aria-hidden="true">↺</span> <span class="rl">Restart</span><kbd aria-hidden="true">Esc</kbd></button></span><button class="exit snd" id="snd" type="button" aria-pressed="true">Sound off</button><a class="exit" href="/en">Exit ×</a></span></div>
+  <div class="clock"><small>Lap time · Douro</small><b id="t">00:00.<em>000</em></b><div class="pen" id="pen"></div></div>
+  <div class="call" id="call"></div>
+  <div class="gl" id="gl">Next · Dual Buoy 1</div><div class="gates" id="gates"></div>
+  
+  <div class="spd"><svg class="gauge" id="gauge" data-g="1" width="162" height="132" viewBox="0 0 162 132">
+    <circle class="disc" cx="62" cy="70" r="58"/>
+    <path class="trk" d="M28.06 103.94A48 48 0 1 1 95.94 103.94"/>
+    <path class="arc" id="spdArc" d="M28.06 103.94A48 48 0 1 1 95.94 103.94" pathLength="100" stroke-dasharray="100 100" stroke-dashoffset="100"/>
+    <line class="tk mj" x1="62" y1="16" x2="62" y2="11" transform="rotate(-135 62 70)"/><line class="tk" x1="62" y1="16" x2="62" y2="14" transform="rotate(-105 62 70)"/><line class="tk mj" x1="62" y1="16" x2="62" y2="11" transform="rotate(-75 62 70)"/><line class="tk" x1="62" y1="16" x2="62" y2="14" transform="rotate(-45 62 70)"/><line class="tk mj" x1="62" y1="16" x2="62" y2="11" transform="rotate(-15 62 70)"/><line class="tk" x1="62" y1="16" x2="62" y2="14" transform="rotate(15 62 70)"/><line class="tk mj" x1="62" y1="16" x2="62" y2="11" transform="rotate(45 62 70)"/><line class="tk" x1="62" y1="16" x2="62" y2="14" transform="rotate(75 62 70)"/><line class="tk mj" x1="62" y1="16" x2="62" y2="11" transform="rotate(105 62 70)"/><line class="tk" x1="62" y1="16" x2="62" y2="14" transform="rotate(135 62 70)"/>    <text class="lb" x="62" y="50">SPEED</text>
+    <text class="n" id="spd" x="62" y="78">0</text>
+    <text class="lb" x="62" y="92">KM/H</text>
+    <g transform="translate(136 0)">
+      <rect class="sg" x="3" y="92.8" width="20" height="6.6"/><rect class="sg" x="3" y="84.6" width="20" height="6.6"/><rect class="sg" x="3" y="76.4" width="20" height="6.6"/><rect class="sg" x="3" y="68.2" width="20" height="6.6"/><rect class="sg" x="3" y="60" width="20" height="6.6"/><rect class="sg" x="3" y="51.8" width="20" height="6.6"/><rect class="sg" x="3" y="43.6" width="20" height="6.6"/><rect class="sg" x="3" y="35.4" width="20" height="6.6"/><rect class="sg" x="3" y="27.2" width="20" height="6.6"/><rect class="sg" x="3" y="19" width="20" height="6.6"/><rect class="sg" x="3" y="10.8" width="20" height="6.6"/><rect class="sg" x="3" y="2.6" width="20" height="6.6"/>      <g class="lit"><rect x="3" y="92.8" width="20" height="6.6"/><rect x="3" y="84.6" width="20" height="6.6"/><rect x="3" y="76.4" width="20" height="6.6"/><rect x="3" y="68.2" width="20" height="6.6"/><rect x="3" y="60" width="20" height="6.6"/><rect x="3" y="51.8" width="20" height="6.6"/><rect x="3" y="43.6" width="20" height="6.6"/><rect x="3" y="35.4" width="20" height="6.6"/><rect x="3" y="27.2" width="20" height="6.6"/><rect x="3" y="19" width="20" height="6.6"/><rect x="3" y="10.8" width="20" height="6.6"/><rect x="3" y="2.6" width="20" height="6.6"/></g>
+      <rect class="pk" id="gPk" x="0" y="0" width="26" height="1.6" transform="translate(0 92)"/>
+      <text class="n gn" id="gg" x="13" y="117">1.0</text>
+      <text class="lb" x="13" y="130">G</text>
+    </g>
+  </svg></div>
+  <div class="lvl" id="lvl"><div class="hz"><i id="lvlW"></i><s></s></div><span id="lvlT">Level</span></div>
+</div>
+<div class="lights" id="lights"><i></i><i></i><i></i></div>
+
+<div class="ov" id="start"><div class="card">
+  <div class="k">AXR · Porto 2026 · Douro track</div>
+  <h1>Fly <em>a lap</em></h1>
+  <ol class="steps"><li>Fly between the <b>green buoys</b>.</li><li>Slalom the <b>chicane</b> on the side marked in red.</li><li>Through the <b>air gate</b>: between the marks, wings level.</li><li>After Dual Buoy 3, make the <b>vertical turn</b> and follow the race track back to the start.</li></ol>
+  <p class="pens">Hit a pylon <b>+1 s</b> · Miss a gate <b>+2 s</b> · Not level <b>+1 s</b></p>
+  <form class="nm" id="nmForm" autocomplete="on"><label for="pname">Pilot name</label><input id="pname" name="nickname" maxlength="16" autocomplete="nickname" placeholder="Your name or nickname" required>
+  <label class="opt"><input type="checkbox" id="lbOpt"> <span>Show my name and lap time on the local leaderboard in this browser</span></label><small class="nmerr" id="nmErr" role="alert"></small>
+  <div class="acts"><button class="btn btn-red" id="go" type="submit">Start the lap →</button><button class="btn btn-ghost" id="lbOpen" type="button">Leaderboard</button></div></form>
+  <div class="ctrl" id="ctrlTxt">Steer with the mouse — the plane follows it. Arrow keys or WASD also work.</div>
+</div></div>
+
+
+<dialog class="ask" id="lbAsk" aria-labelledby="lbAskT" aria-describedby="lbAskP"><form method="dialog">
+  <h2 id="lbAskT">Leaderboard</h2>
+  <p id="lbAskP" aria-live="polite">Your lap time won’t be shown on the local leaderboard in this browser. Tick the box if you’d like your name and time on it.</p>
+  <label class="opt"><input type="checkbox" id="lbAskOpt" autofocus> <span>Show my name and lap time on the local leaderboard in this browser</span></label>
+  <div class="acts"><button class="btn btn-red" value="go">Start the lap →</button><button class="btn btn-ghost" value="back">← Back</button></div>
+</form></dialog>
+
+<div class="ov off" id="end"><div class="card">
+  <div class="k" id="endK">Lap complete</div>
+  <h2 id="endT">00:00.000</h2>
+  <p class="sum" id="sum"></p>
+  <div class="lb"><div class="lbh"><span>Leaderboard · Porto 2026</span><span id="lbRank"></span></div><ol id="lbList"></ol><div class="lbmsg" id="lbMsg" aria-live="polite"></div></div>
+  <div class="acts"><button class="btn btn-red" id="again">Fly again →</button><button class="btn btn-ghost" id="share">Share my time</button><a class="btn btn-ghost" href="/en">← Back to website</a></div>
+  <button class="chg" id="chg" type="button">Not you? Change pilot name</button>
+</div></div>
+
+
+<div class="ov off" id="pause" role="dialog" aria-labelledby="pauseT" inert><div class="card">
+  <h2 id="pauseT">Paused</h2>
+  <div class="acts"><button class="btn btn-red" id="resume" type="button">Resume</button><button class="btn btn-ghost" id="pRst" type="button" aria-keyshortcuts="Escape"><span aria-hidden="true">↺</span> Restart</button><a class="btn btn-ghost" href="/en">← Back to website</a></div>
+</div></div>
+
+<script type="application/json" id="arc-config">{"locale":"en","lang":"en","t":{"UI-001":"Choose","UI-002":"Before take-off","UI-003":"Cookies on AXR","UI-004":"We use necessary cookies to run the site. With your permission, we'd also like to use analytics to improve it and to load YouTube videos.","UI-005":"Accept all","UI-006":"Reject all","UI-007":"Cookie Policy","UI-008":"Your choice","UI-009":"Necessary","UI-010":"Keep the site working and secure, and remember your choices.","UI-011":"Always on","UI-012":"Analytics","UI-013":"Google Analytics: anonymous statistics on how the site is used.","UI-014":"Video","UI-015":"YouTube: plays embedded videos, which sets YouTube cookies.","UI-016":"Save choices","UI-017":"← Back","UI-018":"Sound off","GL-001":"Sound on","GL-028":"Cookie settings","RACE-001":"Lap","RACE-002":"Best","RACE-003":"Best lap","RACE-004":"Scroll to start","RACE-005":"Spd","RACE-006":"Alt","RACE-007":"Hide timing","RACE-008":"Show timing","RACE-009":"Your lap time","RACE-010":"Lap complete","RACE-011":"Think you’re faster? Fly a lap →","RACE-012":"Lap timing","HOME-075":"Smoke on","HOME-089":"Previous phase","HOME-090":"Next phase","HOME-092":"AXR · Race control","HOME-093":"Speed","HOME-094":"Altitude","HOME-095":"G-force","HOME-T001":"Open {year} {name} photos","GAME-001":"Fly a lap — AXR","GAME-002":"GAME-002","GAME-003":"GAME-003","GAME-004":"Air race game","GAME-005":"AXR home","GAME-006":"Exit ×","GAME-007":"Sound on","GAME-008":"Sound off","GAME-009":"Lap time · Douro","GAME-010":"Speed","GAME-011":"Level","GAME-012":"Next · {gate}","GAME-013":"Dual Buoy","GAME-014":"Chicane","GAME-015":"Air Gate","GAME-016":"Vertical turn","GAME-017":"Finish line","GAME-018":"AXR · Porto 2026 · Douro track","GAME-019":"Fly a lap","GAME-020":"Fly between the **green buoys**.","GAME-021":"Slalom the **chicane** on the side marked in red.","GAME-022":"Through the **air gate**: between the marks, wings level.","GAME-023":"After Dual Buoy 3, make the **vertical turn** and follow the race track back to the start.","GAME-024":"Hit a pylon **+1 s** · Miss a gate **+2 s** · Not level **+1 s**","GAME-025":"Pilot name","GAME-026":"Your name or nickname","GAME-027":"GAME-027","GAME-028":"Start the lap →","GAME-029":"Leaderboard","GAME-030":"Steer with the mouse — the plane follows it. Arrow keys or WASD also work.","GAME-031":"Drag your finger to steer — the plane follows it.","GAME-032":"pass left ←","GAME-033":"pass right →","GAME-034":"wings level","GAME-035":"Level the wings","GAME-036":"Climb — between the marks","GAME-037":"Descend — between the marks","GAME-038":"Level ✓","GAME-039":"Smoke on!","GAME-040":"Timer {n} · {time}","GAME-041":"Finish!","GAME-042":"Pylon hit · +1 s","GAME-043":"Wrong side · +2 s","GAME-044":"Missed gate · +2 s","GAME-045":"Incorrect level · +1 s","GAME-046":"Penalties +{n} s","GAME-047":"Lap complete","GAME-048":"New personal best","GAME-049":"{pilot} · Lap time {time} · Penalties {penalties} · Clean gates {x}/{y}","GAME-050":"none","GAME-051":"Local leaderboard","GAME-052":"Times from this browser","GAME-053":"No laps yet — be the first.","GAME-054":"Your rank #{rank} of {total}","GAME-055":"{n} pilot","GAME-056":"{n} pilots","GAME-057":"Oops — not in the top 8 this time.","GAME-058":"Keep training! Your best: {time}","GAME-059":"You're in the top 8 — #{rank}","GAME-060":"Fastest pilot on the Douro!","GAME-061":"Fly again →","GAME-062":"Share my time","GAME-063":"← Back to website","GAME-064":"Not you? Change pilot name","GAME-065":"I flew the Douro race track in {time}. Can you beat it?","GAME-066":"Copied ✓","GAME-X001":"Show my name and lap time on the local leaderboard in this browser","GAME-X002":"Please choose another pilot name.","GAME-X003":"Your lap could not be saved to the leaderboard.","GAME-X004":"Your lap time won’t be shown on the local leaderboard in this browser. Tick the box if you’d like your name and time on it.","GAME-X005":"Your name and lap time will be shown on the local leaderboard in this browser.","GAME-X007":"This name is taken. Please choose another.","GAME-X008":"Restart","GAME-X009":"Pause","GAME-X010":"Paused","GAME-X011":"Resume"},"pages":{"/":"Home","/about":"About","/sport":"The Sport","/pilots":"Pilots & Aircraft","/porto":"Porto Showcase","/host-cities":"Host Cities","/partners":"Partnerships","/contact":"Contact","/play":"Fly the Douro race track","/media":"News & Media","/news":"News","/privacy":"Privacy Policy","/cookies":"Cookies","/terms":"Terms"},"prefixes":{"/news/":"News"},"urls":{"home":"","cookies":"/cookies","play":"/play","laps":"/play/laps","lapsStart":"/play/laps/start","logo":"/images/axr-logo.svg","logoDark":"/images/axr-logo-dark.svg"},"ga":"","csrf":"7drBtchAIuA3yjN1cbSWLP5vUgZlFM83Go9O53Aq"}</script>
+<script type="module" src="/custom.js"></script></body>
+</html>

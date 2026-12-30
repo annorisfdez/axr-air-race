@@ -1,0 +1,1 @@
+var e=`/build/assets/hero-douro-clean-Dxu-1h_F.webp`;export{e as t};
