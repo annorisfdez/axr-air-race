@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://annoris.github.io/axr-air-race/">
-    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Demo-%E2%86%92%20annoris.github.io%2Faxr-air-race-E11D48?style=for-the-badge&labelColor=09090B" alt="Launch AXR — Air Race Series" />
+  <a href="https://annorisfdez.github.io/axr-air-race/">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Demo-%E2%86%92%20annorisfdez.github.io%2Faxr-air-race-E11D48?style=for-the-badge&labelColor=09090B" alt="Launch AXR — Air Race Series" />
   </a>
 </p>
 
@@ -23,7 +23,7 @@
 ## Live Motion Preview
 
 <p align="center">
-  <a href="https://annoris.github.io/axr-air-race/">
+  <a href="https://annorisfdez.github.io/axr-air-race/">
     <img src="axr-air-race-demo.gif" alt="AXR — Air Race Series animated walkthrough preview" width="100%" />
   </a>
 </p>
@@ -70,7 +70,7 @@
 ## Run Locally
 
 ```bash
-git clone https://github.com/annoris/axr-air-race.git
+git clone https://github.com/annorisfdez/axr-air-race.git
 cd axr-air-race
 node server.mjs
 ```
@@ -78,5 +78,5 @@ node server.mjs
 ---
 
 <p align="center">
-  <strong>AXR — Air Race Series</strong> · <a href="https://github.com/annoris/axr-air-race">GitHub Repository</a> · <a href="https://annoris.github.io/axr-air-race/">Live Demo</a>
+  <strong>AXR — Air Race Series</strong> · <a href="https://github.com/annorisfdez/axr-air-race">GitHub Repository</a> · <a href="https://annorisfdez.github.io/axr-air-race/">Live Demo</a>
 </p>
